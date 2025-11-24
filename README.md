@@ -59,3 +59,22 @@ Incorrect review value – “3.0M” (string)
 Size column had values like “19M”, “3.5M”, “201k”, and “Varies with device”
 
 Installs and Price contained symbols (+, $, comma)
+
+Visualization
+
+<img width="1810" height="788" alt="image" src="https://github.com/user-attachments/assets/547e4b8d-d9d5-4406-9f38-171216c2746f" />
+
+<img width="1767" height="375" alt="image" src="https://github.com/user-attachments/assets/9057b3a1-c3cf-4d2f-a216-d2ac12f5fcaa" />
+
+<img width="1752" height="930" alt="image" src="https://github.com/user-attachments/assets/3c960798-5bf1-496e-b810-bb0dbf65bb61" />
+
+<img width="505" height="375" alt="image" src="https://github.com/user-attachments/assets/099ab53a-6758-48d8-a60b-94627a696b6d" />
+
+  <img width="1769" height="840" alt="image" src="https://github.com/user-attachments/assets/c5a58fb2-8097-4b9c-92bf-4e9b6ba6b469" />
+
+  <img width="1422" height="869" alt="image" src="https://github.com/user-attachments/assets/5330b995-46bc-4c8c-9e4a-f14f68ee874e" />
+
+
+
+
+
